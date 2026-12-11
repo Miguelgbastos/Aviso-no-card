@@ -1,0 +1,37 @@
+{
+  "widget": {
+    "name": "widget.name",
+    "description": "widget.description",
+    "short_description": "widget.short_description",
+    "version": "1.4.3",
+    "interface_version": 2,
+    "init_once": true,
+    "locale": [
+      "pt"
+    ],
+    "installation": true,
+    "support": {
+      "link": "https://kommo.com",
+      "email": "marketing@gruponoazul.com.br"
+    }
+  },
+  "locations": [
+    "everywhere",
+    "settings",
+    "advanced_settings"
+  ],
+  "tour": {
+    "is_tour": true,
+    "tour_description": "widget.tour_description"
+  },
+  "advanced": {
+    "title": "advanced.title"
+  },
+  "settings": {
+    "custom": {
+      "name": "settings.custom",
+      "type": "custom",
+      "required": false
+    }
+  }
+}

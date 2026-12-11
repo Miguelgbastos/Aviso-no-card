@@ -1,0 +1,194 @@
+/* Painel de config: contraste + layout (modo claro e escuro do Kommo) */
+.ting-cfg {
+  padding: 20px;
+  font-family: inherit;
+  max-width: 1100px;
+  color: #1f2328;
+  box-sizing: border-box;
+}
+
+.ting-cfg *,
+.ting-cfg *::before,
+.ting-cfg *::after {
+  box-sizing: border-box;
+}
+
+.ting-cfg a {
+  color: #2f8de4;
+}
+
+.ting-cfg .ting-aviso {
+  margin-bottom: 16px;
+  padding: 10px 14px;
+  background: #fff6e0;
+  border: 1px solid #f0d9a0;
+  border-radius: 6px;
+  font-size: 13px;
+  color: #5c4a1a;
+}
+
+.ting-cfg .ting-bloco {
+  margin-bottom: 22px;
+  padding: 16px;
+  background: #f0f2f5;
+  border-radius: 8px;
+  color: #1f2328;
+}
+
+.ting-cfg .ting-mb14 {
+  margin-bottom: 18px;
+}
+
+.ting-cfg .ting-bloco > div > label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #1f2328;
+  line-height: 1.4;
+}
+
+.ting-cfg .ting-hint {
+  display: block;
+  width: 100%;
+  font-size: 12px;
+  color: #5c6570;
+  margin: 8px 0 4px;
+}
+
+.ting-cfg .ting-funis {
+  margin-top: 8px;
+  padding: 0;
+  color: #1f2328;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+}
+
+.ting-cfg .ting-funis label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 4px 8px;
+  font-size: 13px;
+  color: #1f2328;
+  white-space: nowrap;
+  line-height: 1.4;
+  background: #ffffff;
+  border: 1px solid #d8dee6;
+  border-radius: 6px;
+}
+
+.ting-cfg .ting-funis input[type="checkbox"] {
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.ting-cfg h3.ting-titulo {
+  margin: 0 0 12px;
+  font-size: 15px;
+  color: #1f2328;
+  background: #f0f2f5;
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.ting-cfg .ting-regua {
+  margin-bottom: 12px;
+  padding: 12px;
+  border: 1px solid #cfd6dd;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1f2328;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.ting-cfg .ting-regua input,
+.ting-cfg .ting-regua select {
+  margin: 0;
+  padding: 6px 8px;
+  color: #1f2328;
+  background: #fff;
+  border: 1px solid #cfd6dd;
+  border-radius: 4px;
+}
+
+.ting-cfg .ting-regua input.ting_nome {
+  width: 140px;
+}
+
+.ting-cfg .ting-regua input.ting_valor {
+  width: 70px;
+}
+
+.ting-cfg .ting-etapas {
+  flex-basis: 100%;
+  margin-top: 4px;
+  color: #1f2328;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+}
+
+.ting-cfg .ting-etapas label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: 13px;
+  color: #1f2328;
+  white-space: nowrap;
+}
+
+.ting-cfg .ting-btn-sec {
+  margin-top: 10px;
+  padding: 7px 14px;
+  background: #ffffff;
+  border: 1px solid #cfd6dd;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #1f2328;
+  font-size: 14px;
+}
+
+.ting-cfg .ting-btn-pri {
+  padding: 9px 22px;
+  background: #2f8de4;
+  color: #ffffff !important;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.ting-cfg .ting-btn-del {
+  padding: 4px 10px;
+  border: 1px solid #cfd6dd;
+  background: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #1f2328;
+}
+
+.ting-cfg .ting-acoes {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.ting-cfg #ting_msg {
+  font-size: 13px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  color: #1f2328;
+}

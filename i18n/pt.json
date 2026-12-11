@@ -1,0 +1,14 @@
+{
+  "widget": {
+    "name": "Tingimento por conversa",
+    "short_description": "Pinta cards por tempo sem resposta.",
+    "description": "Pinta cards no kanban conforme quem enviou a última mensagem e o tempo decorrido.",
+    "tour_description": "Pinta cards no kanban conforme quem enviou a última mensagem e o tempo decorrido."
+  },
+  "advanced": {
+    "title": "Tingimento por conversa"
+  },
+  "settings": {
+    "custom": " "
+  }
+}
